@@ -1,0 +1,36 @@
+[user]
+	email = # TODO: set email.
+	name = # TODO: set name.
+[color]
+	ui = auto
+[core]
+	pager = less -FMRiX
+	excludesfile = ~/.config/git/excludes
+	editor = vim
+[push]
+	default = simple
+[pull]
+	rebase = false
+[alias]
+	dag = log --graph --all --format='format:%C(yellow)%h%C(reset) %C(blue)\"%an\" <%ae>%C(reset) %C(magenta)%cr%C(reset)%C(auto)%d%C(reset)%n%s'  --date-order
+	st = status
+	in = fetch --all --prune
+	ppull = pull --prune
+	ci = commit -a
+	cia = commit -a --amend
+	mrg = merge --no-commit --no-ff
+	mm = merge main
+	co = checkout
+	cob = checkout -b
+	br = branch
+	sum = show --name-status --decorate
+	glog = log --graph --all --decorate
+	log1 = log --graph --all --oneline
+	sync = branch -f main origin/main
+	track = branch -u origin/main
+	follow = rebase origin/main
+	pristine = !git reset --hard && git clean -fdx
+
+[init]
+	defaultBranch = main
+
